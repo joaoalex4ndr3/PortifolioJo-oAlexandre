@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Desenvolvedor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="cabecalho">
+    <div class="logo-container">
+        <a href="#home" class="logo-link">
+            <span class="logo-text">João A.</span>
+        </a>
+    </div>
+    <nav class="menu">
+        <p><a href="#home">Home</a></p>
+        <p><a href="#sobre">Sobre mim</a></p>
+        <p><a href="#habilidades">Habilidades</a></p>
+        <p><a href="#projetos">Projetos</a></p>
+    </nav>
+
+    <button id="theme-toggle" class="theme-btn">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+
+    <div class="menu-mobile-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+    <!-- Hero / Home -->
+    <section id="home" class="hero">
+        <canvas id="constelacao"></canvas>
+        <div class="hero-content">
+            <p class="hero-subtitle typing" data-text="Olá, eu sou"></p>
+            <h1 class="hero-title typing" data-text="João Alexandre"></h1>
+            <p class="hero-description typing" data-text="Desenvolvedor Full Stack & Designer de Interfaces"></p>
+            <div class="hero-buttons">
+                <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+                <a href="assets\currículo.pdf" download="currículo.pdf" class="btn btn-primary">Currículo <i
+                        class="fa-solid fa-download"></i> </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Sobre mim -->
+    <section id="sobre" class="sobre">
+    <div class="container">
+        <h2 class="section-title">Sobre <span>mim</span></h2>
+        <div class="sobre-content">
+            <div class="sobre-texto fade-in">
+                <p>Olá! Meu nome é João Alexandre e sou apaixonado por criar soluções digitais que unem design
+                    elegante e funcionalidade robusta. Com 2 anos de experiência em desenvolvimento web, já
+                    trabalhei em projetos que vão desde landing pages até sistemas complexos.</p>
+                <p>---</p>
+                <p>Minha jornada na programação começou quando me candidatei a vaga de ADS no curso técnico do
+                    SENAI. Hoje, busco constantemente aprender novas tecnologias e melhores práticas para entregar
+                    produtos de alta qualidade.</p>
+                <p>---</p>
+                <p><strong>Objetivo profissional:</strong> Ter uma carreira consolidada na área de tecnologia.</p>
+            </div>
+
+            <div class="sobre-stats fade-in">
+    <div class="sobre-foto">
+        <img src="assets\showMe.jfif" alt="João Alexandre">
+    </div>
+
+    <div class="stats-container">
+        <div class="stat-item">
+            <span class="stat-number">3+</span>
+            <span class="stat-label">Anos de experiência</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">4+</span>
+            <span class="stat-label">Projetos</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number">8+</span>
+            <span class="stat-label">Tecnologias</span>
+        </div>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="habilidades">
+        <div class="container">
+            <h2 class="section-title">Minhas <span>habilidades</span></h2>
+
+            <div class="skills-grid">
+                <div class="skills-category fade-in">
+                    <h3>Hard Skills</h3>
+                    <div class="skills-cubes-grid">
+                        <div class="skill-cube">
+                            <i class="devicon-html5-plain"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-cube">
+                            <i class="devicon-css3-plain"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-cube">
+                            <i class="devicon-javascript-plain"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-cube">
+                            <i class="devicon-react-original"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-cube">
+                            <i class="devicon-nodejs-plain"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-cube">
+                            <i class="devicon-mysql-plain"></i>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category fade-in">
+                    <h3>Soft Skills</h3>
+                    <div class="soft-skills">
+                        <div class="soft-skill">
+                            <span>Comunicação</span>
+                        </div>
+                        <div class="soft-skill">
+                            <span>Trabalho em equipe</span>
+                        </div>
+                        <div class="soft-skill">
+                            <span>Resolução de problemas</span>
+                        </div>
+                        <div class="soft-skill">
+                            <span>Gestão de tempo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="projetos">
+        <div class="container">
+            <h2 class="section-title">Meus <span>projetos</span></h2>
+            <div class="projetos-grid">
+
+                <div class="projeto-card fade-in">
+                    <div class="card-image">
+                        <i class="fa-solid fa-laptop-code projeto-icon"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Lading Page sobre a ecola literária Realismo</h3>
+                        <p>Projeto desenvolvido visando apresentar a estética e os princípios do movimento realista na literatura.</p>
+                        <div class="card-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="#" class="card-link">Ver demo</a>
+                            <a href="#" class="card-link">Código</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projeto-card fade-in">
+                    <div class="card-image">
+                        <i class="fa-solid fa-laptop-code projeto-icon"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Gabriel BarberShop</h3>
+                        <p>Projeto desenvolvido para gerenciar o funcionamento de uma barbearia, incluindo agendamento de serviços e gerenciamento de clientes.</p>
+                        <div class="card-tags">
+                            <span>React</span>
+                            <span>Tailwind CSS</span>
+                            <span>Spring Boot</span>
+                            <span>SQL</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="#" class="card-link">Código</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projeto-card fade-in">
+                    <div class="card-image">
+                        <i class="fa-solid fa-laptop-code projeto-icon"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Brawl Tech</h3>
+                        <p>Site desenvolvido para divulgar as lutas do mundo todo e suas culturas</p>
+                        <div class="card-tags">
+                            <span>React</span>  
+                            <span>Tailwind CSS</span>
+                            <span>Mongo Db</span>
+                            <span>SQL</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="#" class="card-link">Ver demo</a>
+                            <a href="#" class="card-link">Código</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+
+                <!-- Coluna 1 -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Sobre</h4>
+                    <p class="footer-text">
+                        Transformando ideias em experiências digitais excepcionais através de soluções inovadoras e
+                        design de qualidade.
+                    </p>
+                    <div class="footer-social">
+                        <a target="_blank" href="https://www.linkedin.com/in/joão-pereira-6a79b9361/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a target="_blank" href="https://github.com/joaoalex4ndr3" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>                    </div>
+                </div>
+
+                <!-- Coluna 3 -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Contato</h4>
+                    <ul class="footer-contact">
+                        <li><a href="mailto:joao.pereira.dev2024@gmail.com">joao.pereira.dev2024@gmail.com</a></li>
+                        <li><a href="tel:+5515997988615">+55 (15) 99798-8615</a></li>
+                        <li>Sorocaba, SP - Brasil</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 <span class="copyright-highlight">João Alexandre</span>. Todos os direitos
+                        reservados.</p>
+                    <p class="developer-credit">Desenvolvido com <span class="heart"></span> por João Alexandre</p>
+                </div>
+
+                <div class="footer-legal">
+                    <a href="/privacidade">Política de Privacidade</a>
+                    <span class="separator">|</span>
+                    <a href="/termos">Termos de Uso</a>
+                    <span class="separator">|</span>
+                    <a href="/cookies">Política de Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
